@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "piiredact"
+version = "0.1.0"
+description = "Find and mask PII (email, phone, PAN, Aadhaar, card, IP) in text and CSV, with an audit log."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+piiredact = "piiredact.cli:main"
+
+[tool.setuptools]
+packages = ["piiredact"]
