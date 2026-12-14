@@ -1,0 +1,6 @@
+customer_id,name,email,phone,kyc_note,last_login_ip
+C-1001,Asha Kumar,asha.kumar@example.com,+91 98765 43210,PAN ABCPE1234F verified,203.0.113.7
+C-1002,Ravi Shah,ravi.s@example.org,9123456780,Aadhaar 3456 7890 1238 on file,198.51.100.23
+C-1003,Meera Iyer,,022 2345 6789,card 4111 1111 1111 1111 used for deposit,192.0.2.44
+C-1004,John Dsouza,john@example.net,+44 20 7946 0958,no documents yet,
+C-1005,Fatima Khan,fatima.k@example.com,,invoice 100023456789 raised on 2024-12-01,203.0.113.90
